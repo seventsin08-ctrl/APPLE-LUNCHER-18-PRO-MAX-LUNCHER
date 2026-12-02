@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Ultimate Launcher</string>
+    <string name="settings_title">Launcher Settings</string>
+    <string name="tools_title">Tools</string>
+    <string name="standby_title">StandBy</string>
+    <string name="island_channel">Dynamic Island</string>
+    <string name="reminder_channel">Reminders</string>
+</resources>
